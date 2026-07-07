@@ -69,7 +69,8 @@ Example visualization:
 
 
 * Note *
-- you won't find the Data folder in project files because it's too large so insteed that is link to the files
+- you won't find the Data folder in project files because it's too large so insteed that is link to the dataset
 - url -> "https://www.kaggle.com/datasets/austinreese/craigslist-carstrucks-data"
 - after downloading it and extract data put it into folder named **Data**
-- then you can run the code if want **thanks**
+- then you can run the code if want
+ **thanks**
